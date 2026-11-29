@@ -39,8 +39,8 @@ layers:
   - LEFT WIN
   - LEFT ALT
   - {t: 変換, h: '6'}
-  - {t: ENTER, h: LEFT CONTROL}
-  - {t: '&to_layer_0 LEFT_SHIFT', h: kigou}
+  - {t: ENTER, h: LEFT SHIFT}
+  - {t: '&to_layer_0 LEFT_CONTROL', h: kigou}
   - '&Rctl'
   - {t: SPACE, h: RIGHT SHIFT}
   - {t: MOUSE, h: toggle}
@@ -173,8 +173,8 @@ layers:
   - '&to_layer_0 LEFT_WIN'
   - '&to_layer_0 LEFT_ALT'
   - {t: 変換, h: '6'}
-  - {t: '&to_layer_0 ENTER', h: LEFT CONTROL}
-  - {t: '&to_layer_0 LEFT_SHIFT', h: kigou}
+  - {t: '&to_layer_0 ENTER', h: LEFT SHIFT}
+  - {t: '&to_layer_0 LEFT_CONTROL', h: kigou}
   - '7'
   - {t: default, h: toggle}
   - {t: MOUSE, h: toggle}
