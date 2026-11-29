@@ -171,8 +171,11 @@
         };
 
         /* Tap is a middle click. Hold opens SCROLL (layer 10) without turning MOUSE off.
-         * hold-preferred so the hold sticks once another key is down, and after 200ms
-         * even if only the trackball is moving. A held middle-click drag is no longer possible.
+         * hold-while-undecided turns that layer on at the press, so a moving ball
+         * scrolls on the next report instead of waiting out the tapping term.
+         * Releasing before 150ms is still a tap. A moving ball can scroll during that
+         * brief press. retro-tap is off, so a real hold does not also click.
+         * A held middle-click drag is no longer possible.
          */
         mclk_scroll: mclk_scroll {
             compatible = "zmk,behavior-hold-tap";
@@ -180,8 +183,9 @@
             bindings = <&mo>, <&mkp>;
             #binding-cells = <2>;
             flavor = "hold-preferred";
-            tapping-term-ms = <200>;
+            tapping-term-ms = <150>;
             quick-tap-ms = <0>;
+            hold-while-undecided;
         };
 
     };
@@ -292,9 +296,10 @@
             >;
         };
 
+        /* = (JP_EQUAL) sits directly above this layer's - (position 17, layer-0 K). */
         NUM-2 {
             bindings = <
-&none  &none  &none  &none  &none                    &none         &kp KP_N1  &kp KP_N2  &kp KP_N3  &kp KP_PLUS
+&none  &none  &none  &none  &none                    &kp JP_EQUAL  &kp KP_N1  &kp KP_N2  &kp KP_N3  &kp KP_PLUS
 &none  &none  &none  &none  &none  &none      &kp KP_NUM  &kp JP_MINUS  &kp KP_N4  &kp KP_N5  &kp KP_N6  &kp KP_MULTIPLY
 &none  &none  &none  &none  &none  &none      &none  &none         &kp KP_N7  &kp KP_N8  &kp KP_N9  &kp KP_DIVIDE
 &none  &none  &none  &none  &none  &none      &none  &kp KP_N0                                &none
