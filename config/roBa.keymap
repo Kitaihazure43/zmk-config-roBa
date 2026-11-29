@@ -6,7 +6,8 @@
 
 /* Layers:
  * 0 default, 1 FUNCTION, 2 NUM, 3 ARROW, 4 MOUSE,
- * 5 scroll/BT (hold the 変換 thumb), 6 kigou, 7 layer_7, 8 NUM-2, 9 kakko.
+ * 5 BT (hold the 変換 thumb, or &mo 5), 6 kigou, 7 layer_7, 8 NUM-2, 9 kakko,
+ * 10 SCROLL (hold the mouse-layer middle click). Appended so 0–9 stay put.
  *
  * Symbol keys use keys_ja.h so a JIS OS layout produces the named character.
  * Number keys on symbol/num layers are keypad codes (KP_N0..KP_N9).
@@ -19,7 +20,8 @@
 
 &trackball {
     automouse-layer = <4>;
-    scroll-layers = <5>;
+    /* SCROLL is momentary on top of the mouse layer, so layer 4 stays active. */
+    scroll-layers = <10>;
 };
 
 / {
@@ -155,6 +157,20 @@
             quick-tap-ms = <0>;
         };
 
+        /* Tap is a middle click. Hold opens SCROLL (layer 10) without turning MOUSE off.
+         * hold-preferred so the hold sticks once another key is down, and after 200ms
+         * even if only the trackball is moving. A held middle-click drag is no longer possible.
+         */
+        mclk_scroll: mclk_scroll {
+            compatible = "zmk,behavior-hold-tap";
+            label = "MCLK_SCROLL";
+            bindings = <&mo>, <&mkp>;
+            #binding-cells = <2>;
+            flavor = "hold-preferred";
+            tapping-term-ms = <200>;
+            quick-tap-ms = <0>;
+        };
+
     };
 
     keymap {
@@ -207,11 +223,15 @@
             sensor-bindings = <&inc_dec_kp LC(PAGE_UP) LC(PAGE_DOWN)>;
         };
 
-        /* Right home row: back, left click, middle click (held while the key is down), right click.
-         * Paste stays on the comma key. Cut and copy are swapped: both cut keys
-         * (period and V) are copy, and the O key is cut.
+        /* Right home row: left click, middle click (held while the key is down), right click.
+         * Position 17 (layer 0 K) is &to_layer_0 K, not mouse-back.
+         * Left edit column (column 3: comma, O, V on layer 0), top to bottom:
+         * cut (Ctrl+X), copy (Ctrl+C), paste (Ctrl+V).
+         * The period key (column 4) stays copy. Ctrl+F and Ctrl+A stay.
          * Double-click is directly under left click.
-         * Hold the 変換 thumb to scroll. Enter is the enter thumb.
+         * Tap the middle click for a click. Hold it to scroll (layer 10) while MOUSE stays on.
+         * The 変換 thumb still opens the Bluetooth layer, and no longer scrolls.
+         * Enter is the enter thumb.
          * The right-edge key toggles this layer.
          * Keys that were blank use &to 0 (only layer 0 stays on), then tap the
          * layer-0 key in that position. Keys that already do something are unchanged.
@@ -220,9 +240,9 @@
          */
         MOUSE {
             bindings = <
-&to_layer_0 Q    &to_layer_0 J  &kp LC(F)       &kp LC(V)      &kp LC(C)                                                              &to_layer_0 F          &to_layer_0 W  &to_layer_0 R  &to_layer_0 Y  &to_layer_0 P
-&to_layer_0 E    &to_layer_0 I  &kp LC(A)       &kp LC(X)      &to_layer_0 MINUS     &screenshot                    &to_layer_0_p          &mkp MB4           &mkp LCLK      &mkp MCLK      &mkp RCLK      &to 0
-&to_layer_0 X    &to_layer_0 L  &to_layer_0 C   &kp LC(C)      &to_layer_0 SLASH     &mo 5                          &to_layer_0 SEMICOLON  &to_layer_0 G      &dblclk        &to_layer_0 M  &to_layer_0 Z  &to_layer_0 B
+&to_layer_0 Q    &to_layer_0 J  &kp LC(F)       &kp LC(X)      &kp LC(C)                                                              &to_layer_0 F          &to_layer_0 W  &to_layer_0 R  &to_layer_0 Y  &to_layer_0 P
+&to_layer_0 E    &to_layer_0 I  &kp LC(A)       &kp LC(C)      &to_layer_0 MINUS     &screenshot                    &to_layer_0_p          &to_layer_0 K      &mkp LCLK      &mclk_scroll 10 MCLK &mkp RCLK &to 0
+&to_layer_0 X    &to_layer_0 L  &to_layer_0 C   &kp LC(V)      &to_layer_0 SLASH     &mo 5                          &to_layer_0 SEMICOLON  &to_layer_0 G      &dblclk        &to_layer_0 M  &to_layer_0 Z  &to_layer_0 B
 &to_layer_0 ESC  &to_layer_0 LEFT_WIN  &to_layer_0 LEFT_ALT  &mo 5  &kp ENTER  &to 0             &mo 7      &to 0                                             &tog 4
             >;
         };
@@ -272,6 +292,16 @@
 &none  &none  &none  &none  &none  &none      &none  &none  &kp JP_LBKT  &kp JP_DQT    &kp JP_RBKT  &none
 &none  &none  &none  &none  &none  &none      &none  &none  &kp JP_LBRC  &kp JP_GRAVE  &kp JP_RBRC  &none
 &none  &none  &none  &none  &none  &none      &none  &none                                         &none
+            >;
+        };
+
+        /* Transparent so the mouse layer stays underneath and its keys still work. */
+        SCROLL {
+            bindings = <
+&trans  &trans  &trans  &trans  &trans                    &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans      &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans      &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans      &trans  &trans                          &trans
             >;
         };
 
