@@ -152,7 +152,7 @@ layers:
   - {t: '-', h: to 0}
   - '&screenshot'
   - '&to_layer_0_p'
-  - '&mkp MB4'
+  - '&to_layer_0 K'
   - '&mkp LCLK'
   - '&mkp MCLK'
   - '&mkp RCLK'
