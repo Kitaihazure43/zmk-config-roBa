@@ -62,13 +62,13 @@
             key-positions = <41 18>;
         };
 
-        /* Default layer: L (position 23) + C (position 24) = Ctrl+Z.
-         * Highest active layer must be 0, so number layers do not steal this chord.
+        /* L (position 23) + C (position 24) = Ctrl+Z on every layer.
+         * No other combo uses these positions. Where the keys are not L and C,
+         * pressing both still sends Ctrl+Z and those keys wait out the 50ms term.
          */
         ctrl_z {
             bindings = <&kp LC(Z)>;
             key-positions = <23 24>;
-            layers = <0>;
             timeout-ms = <50>;
         };
     };

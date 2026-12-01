@@ -459,4 +459,3 @@ combos:
   k: '='
 - p: [23, 24]
   k: Ctl+Z
-  l: [default]

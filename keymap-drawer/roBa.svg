@@ -492,6 +492,10 @@ path.combo {
 <rect rx="6" ry="6" x="482" y="142" width="28" height="26" class="combo"/>
 <text x="496" y="155" class="combo tap">=</text>
 </g>
+<g class="combo combopos-2">
+<rect rx="6" ry="6" x="98" y="130" width="28" height="26" class="combo"/>
+<text x="112" y="143" class="combo tap">Ctl+Z</text>
+</g>
 </g>
 </g>
 <g transform="translate(30, 689)" class="layer-NUM">
@@ -702,6 +706,10 @@ path.combo {
 <rect rx="6" ry="6" x="482" y="142" width="28" height="26" class="combo"/>
 <text x="496" y="155" class="combo tap">=</text>
 </g>
+<g class="combo combopos-2">
+<rect rx="6" ry="6" x="98" y="130" width="28" height="26" class="combo"/>
+<text x="112" y="143" class="combo tap">Ctl+Z</text>
+</g>
 </g>
 </g>
 <g transform="translate(30, 1033)" class="layer-ARROW">
@@ -904,6 +912,10 @@ path.combo {
 <path d="M496,155 l27,-48" class="combo"/>
 <rect rx="6" ry="6" x="482" y="142" width="28" height="26" class="combo"/>
 <text x="496" y="155" class="combo tap">=</text>
+</g>
+<g class="combo combopos-2">
+<rect rx="6" ry="6" x="98" y="130" width="28" height="26" class="combo"/>
+<text x="112" y="143" class="combo tap">Ctl+Z</text>
 </g>
 </g>
 </g>
@@ -1160,6 +1172,10 @@ path.combo {
 <rect rx="6" ry="6" x="482" y="142" width="28" height="26" class="combo"/>
 <text x="496" y="155" class="combo tap">=</text>
 </g>
+<g class="combo combopos-2">
+<rect rx="6" ry="6" x="98" y="130" width="28" height="26" class="combo"/>
+<text x="112" y="143" class="combo tap">Ctl+Z</text>
+</g>
 </g>
 </g>
 <g transform="translate(30, 1722)" class="layer-6">
@@ -1361,6 +1377,10 @@ path.combo {
 <rect rx="6" ry="6" x="482" y="142" width="28" height="26" class="combo"/>
 <text x="496" y="155" class="combo tap">=</text>
 </g>
+<g class="combo combopos-2">
+<rect rx="6" ry="6" x="98" y="130" width="28" height="26" class="combo"/>
+<text x="112" y="143" class="combo tap">Ctl+Z</text>
+</g>
 </g>
 </g>
 <g transform="translate(30, 2067)" class="layer-kigou">
@@ -1552,6 +1572,10 @@ path.combo {
 <path d="M496,155 l27,-48" class="combo"/>
 <rect rx="6" ry="6" x="482" y="142" width="28" height="26" class="combo"/>
 <text x="496" y="155" class="combo tap">=</text>
+</g>
+<g class="combo combopos-2">
+<rect rx="6" ry="6" x="98" y="130" width="28" height="26" class="combo"/>
+<text x="112" y="143" class="combo tap">Ctl+Z</text>
 </g>
 </g>
 </g>
@@ -1763,6 +1787,10 @@ path.combo {
 <rect rx="6" ry="6" x="482" y="142" width="28" height="26" class="combo"/>
 <text x="496" y="155" class="combo tap">=</text>
 </g>
+<g class="combo combopos-2">
+<rect rx="6" ry="6" x="98" y="130" width="28" height="26" class="combo"/>
+<text x="112" y="143" class="combo tap">Ctl+Z</text>
+</g>
 </g>
 </g>
 <g transform="translate(30, 2756)" class="layer-NUM-2">
@@ -1951,6 +1979,10 @@ path.combo {
 <rect rx="6" ry="6" x="482" y="142" width="28" height="26" class="combo"/>
 <text x="496" y="155" class="combo tap">=</text>
 </g>
+<g class="combo combopos-2">
+<rect rx="6" ry="6" x="98" y="130" width="28" height="26" class="combo"/>
+<text x="112" y="143" class="combo tap">Ctl+Z</text>
+</g>
 </g>
 </g>
 <g transform="translate(30, 3100)" class="layer-kakko">
@@ -2103,6 +2135,10 @@ path.combo {
 <path d="M496,155 l27,-48" class="combo"/>
 <rect rx="6" ry="6" x="482" y="142" width="28" height="26" class="combo"/>
 <text x="496" y="155" class="combo tap">=</text>
+</g>
+<g class="combo combopos-2">
+<rect rx="6" ry="6" x="98" y="130" width="28" height="26" class="combo"/>
+<text x="112" y="143" class="combo tap">Ctl+Z</text>
 </g>
 </g>
 </g>
@@ -2285,6 +2321,10 @@ path.combo {
 <path d="M496,155 l27,-48" class="combo"/>
 <rect rx="6" ry="6" x="482" y="142" width="28" height="26" class="combo"/>
 <text x="496" y="155" class="combo tap">=</text>
+</g>
+<g class="combo combopos-1">
+<rect rx="6" ry="6" x="98" y="130" width="28" height="26" class="combo"/>
+<text x="112" y="143" class="combo tap">Ctl+Z</text>
 </g>
 </g>
 </g>
