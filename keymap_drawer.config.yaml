@@ -46,6 +46,7 @@ parse_config:
     "&kp INT3": "¥"
     "&kp INT4": "変換"
     "&kp INT5": "無変換"
+    "&kp GRAVE": "半角/全角"
     "&kp COMMA": ","
     "&kp PERIOD": "."
     "&kp MINUS": "-"

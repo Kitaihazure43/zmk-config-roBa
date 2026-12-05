@@ -228,11 +228,11 @@ layers:
   - kakko
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - '='
+  - ^
   - '!'
   - '#'
   - '?'
-  - {t: ▽, type: trans}
+  - ^
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - kakko
@@ -241,29 +241,29 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - '~'
-  - '['
+  - '@'
   - ':'
-  - \
+  - ¥
+  - '|'
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - Gui+.
   - {t: ▽, type: trans}
   - FUNCTION
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - '&sys_reset'
   - {t: ▽, type: trans}
   - '&'
   - ;
+  - $
   - _
-  - {t: ▽, type: trans}
   - Sft+Gui+G
-  - Gui+.
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {type: held}
-  - {t: ▽, type: trans}
+  - 半角/全角
   - SPACE
   - {t: ▽, type: trans}
   '7':
