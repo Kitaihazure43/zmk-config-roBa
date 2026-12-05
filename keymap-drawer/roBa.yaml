@@ -251,7 +251,7 @@ layers:
   - FUNCTION
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - '&sys_reset'
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - '&'
   - ;
@@ -263,7 +263,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {type: held}
-  - 半角/全角
+  - {t: ▽, type: trans}
   - SPACE
   - {t: ▽, type: trans}
   '7':
