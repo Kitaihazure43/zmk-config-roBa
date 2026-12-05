@@ -341,15 +341,16 @@
             >;
         };
 
-        /* Position 19 is directly above this layer's `;` (JP_SEMI, position 31).
-         * It was `'` (JP_SQT). JP_COLON is the JIS colon.
+        /* Right half, inner to outer. Rows 1–2 have an extra inner key.
+         * The row-2 inner key and the thumb under Rctl stay transparent.
+         * GUI+. is one row above the left thumb, same column.
          */
         kigou {
             bindings = <
-&trans         &screenshot     &mo 9   &trans  &trans                      &kp JP_EQUAL  &kp JP_EXCL  &kp JP_HASH  &kp JP_QMARK  &trans
-&trans         &trans          &mo 9   &mo 8   &trans  &trans      &trans  &kp JP_TILDE  &kp JP_LBKT  &kp JP_COLON &kp JP_BSLH   &trans
-&trans         &trans          &trans  &mo 1   &trans  &trans      &trans  &trans        &kp JP_AMPS  &kp JP_SEMI  &kp JP_UNDER  &trans
-&kp LS(LG(G))  &kp LG(PERIOD)  &trans  &trans  &trans  &trans      &trans  &kp SPACE                                         &trans
+&trans         &screenshot     &mo 9   &trans  &trans                      &kp JP_CARET  &kp JP_EXCL  &kp JP_HASH  &kp JP_QMARK  &kp JP_CARET
+&trans         &trans          &mo 9   &mo 8   &trans  &trans      &trans  &kp JP_TILDE  &kp JP_AT    &kp JP_COLON &kp JP_YEN    &kp JP_PIPE
+&trans         &kp LG(PERIOD)  &trans  &mo 1   &trans  &trans      &trans     &trans     &kp JP_AMPS  &kp JP_SEMI  &kp JP_DLLR   &kp JP_UNDER
+&kp LS(LG(G))  &trans          &trans  &trans  &trans  &trans      &trans     &kp SPACE                                         &trans
             >;
         };
 
