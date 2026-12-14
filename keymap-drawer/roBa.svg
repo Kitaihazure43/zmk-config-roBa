@@ -336,6 +336,10 @@ path.combo {
 <rect rx="6" ry="6" x="98" y="130" width="28" height="26" class="combo"/>
 <text x="112" y="143" class="combo tap">Ctl+Z</text>
 </g>
+<g class="combo combopos-5">
+<rect rx="6" ry="6" x="154" y="130" width="28" height="26" class="combo"/>
+<text x="168" y="143" class="combo tap">DELETE</text>
+</g>
 </g>
 </g>
 <g transform="translate(30, 344)" class="layer-FUNCTION">
@@ -1175,6 +1179,10 @@ path.combo {
 <g class="combo combopos-2">
 <rect rx="6" ry="6" x="98" y="130" width="28" height="26" class="combo"/>
 <text x="112" y="143" class="combo tap">Ctl+Z</text>
+</g>
+<g class="combo combopos-3">
+<rect rx="6" ry="6" x="154" y="130" width="28" height="26" class="combo"/>
+<text x="168" y="143" class="combo tap">Del</text>
 </g>
 </g>
 </g>
