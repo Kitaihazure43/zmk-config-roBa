@@ -459,3 +459,9 @@ combos:
   k: '='
 - p: [23, 24]
   k: Ctl+Z
+- p: [24, 25]
+  k: DELETE
+  l: [default]
+- p: [24, 25]
+  k: Del
+  l: [MOUSE]
